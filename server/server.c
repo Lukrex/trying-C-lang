@@ -4,7 +4,7 @@
 #include <stdio.h>
 #include <arpa/inet.h>
 
-int main() {
+int main(void) {
     int socket_fd = socket(AF_INET, SOCK_STREAM, 0);
     if(socket_fd == -1) return 1;
     
